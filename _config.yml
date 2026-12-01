@@ -1,5 +1,7 @@
 # in _config.yml
-title: "Ekonomická analýza"
+title: "Kvantitatívna ekonomická analýza"
+author: "Karol Szomolányi, Martin Lukáčik a Adriana Lukáčiková"
+
 logo: logo.png
 execute:
   execute_notebooks: "off"
